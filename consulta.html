@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta de proyectos | Simon</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Consulta de proyectos</h1>
+        <p>Explora mis trabajos académicos en desarrollo de software</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Resultado de la consulta</h2>
+
+            <p id="mensaje"></p>
+
+            <div id="resultado">
+                <h3>Proyecto seleccionado</h3>
+                <p id="proyecto"></p>
+
+                <h3>Tema de interés</h3>
+                <p id="tema"></p>
+
+                <p id="descripcion"></p>
+            </div>
+
+            <p>
+                Esta consulta forma parte de una demostración académica
+                del funcionamiento de formularios HTML mediante el método GET.
+                Los datos recibidos no se almacenan.
+            </p>
+
+            <a href="index.html#proyectos">Regresar a mis proyectos</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>Portafolio personal | 2026</p>
+    </footer>
+
+    <script>
+        const parametros = new URLSearchParams(window.location.search);
+
+        const proyectos = {
+            pacientes: {
+                nombre: "Sistema de gestión de pacientes y citas médicas",
+                descripcion: "Este proyecto utiliza C#, Windows Forms y MySQL para organizar información de pacientes y administrar registros de citas médicas."
+            },
+            equipos: {
+                nombre: "Sistema de gestión de equipos de fútbol",
+                descripcion: "Este proyecto utiliza C# y MySQL para registrar y consultar información de equipos, ciudades, jugadores, directores técnicos y valores de inscripción."
+            }
+        };
+
+        const temas = {
+            funcionamiento: "Funcionamiento general",
+            interfaz: "Interfaz de usuario",
+            "base-datos": "Base de datos"
+        };
+
+        const proyecto = parametros.get("proyecto");
+        const tema = parametros.get("tema");
+
+        const mensaje = document.getElementById("mensaje");
+        const resultado = document.getElementById("resultado");
+
+        if (proyectos[proyecto] && temas[tema]) {
+            mensaje.textContent = "La consulta fue recibida correctamente.";
+
+            document.getElementById("proyecto").textContent =
+                proyectos[proyecto].nombre;
+
+            document.getElementById("tema").textContent =
+                temas[tema];
+
+            document.getElementById("descripcion").textContent =
+                proyectos[proyecto].descripcion;
+        } else {
+            mensaje.textContent =
+                "No se recibió una selección válida. Regresa al portafolio y completa el formulario.";
+
+            resultado.hidden = true;
+        }
+    </script>
+
+</body>
+</html>

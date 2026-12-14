@@ -1,0 +1,284 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0B0F0D;
+    color: #E5EDE8;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #141D18;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+header h1 {
+    color: #39D98A;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+nav {
+    background-color: #1D2B23;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 18px;
+}
+
+nav a {
+    color: #E5EDE8;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #39D98A;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+section {
+    background-color: #141D18;
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 1px solid #263B2E;
+    border-radius: 12px;
+}
+
+section h2 {
+    color: #39D98A;
+    margin-bottom: 18px;
+}
+
+footer {
+    background-color: #141D18;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+article {
+    background-color: #1D2B23;
+    padding: 22px;
+    margin-top: 20px;
+    border: 1px solid #30483A;
+    border-radius: 10px;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+article:hover {
+    transform: translateY(-4px);
+    border-color: #39D98A;
+}
+
+article h3 {
+    color: #39D98A;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+article p {
+    margin-bottom: 12px;
+}
+
+article strong {
+    color: #8CE8B5;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+caption {
+    color: #8CE8B5;
+    font-weight: bold;
+    padding: 12px;
+}
+
+th {
+    background-color: #1D2B23;
+    color: #39D98A;
+    text-align: left;
+}
+
+th, td {
+    padding: 15px;
+    border-bottom: 1px solid #30483A;
+}
+
+td {
+    color: #E5EDE8;
+}
+
+tbody tr {
+    background-color: #141D18;
+    transition: background-color 0.3s;
+}
+
+tbody tr:hover {
+    background-color: #1D2B23;
+}
+ul {
+    padding-left: 25px;
+    margin-top: 15px;
+}
+
+li {
+    margin-bottom: 12px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+label {
+    color: #8CE8B5;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    background-color: #0B0F0D;
+    color: #E5EDE8;
+    border: 1px solid #30483A;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+button {
+    background-color: #39D98A;
+    color: #07130C;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #8CE8B5;
+}
+
+a {
+    transition: color 0.3s;
+}
+
+main a {
+    color: #39D98A;
+}
+
+main a:hover {
+    color: #8CE8B5;
+}
+
+img,
+audio {
+    max-width: 100%;
+    margin-top: 15px;
+}
+
+img {
+    height: auto;
+    border-radius: 10px;
+}
+
+:focus-visible {
+    outline: 3px solid #39D98A;
+    outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 35px 15px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav {
+        gap: 15px;
+        padding: 15px 10px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    main {
+        padding: 20px 12px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    article {
+        padding: 16px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    th, td {
+        padding: 12px;
+    }
+}
+#resultado {
+    background-color: #1D2B23;
+    border: 1px solid #30483A;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+#resultado p {
+    margin-bottom: 12px;
+}
+
+#resultado p:last-child {
+    margin-bottom: 0;
+}
+
+section > a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 11px 18px;
+    background-color: #39D98A;
+    color: #07130C;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 7px;
+}
+
+section > a:hover {
+    background-color: #8CE8B5;
+}

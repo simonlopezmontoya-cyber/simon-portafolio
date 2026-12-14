@@ -1,0 +1,47 @@
+PORTAFOLIO PERSONAL - SIMON
+
+DESCRIPCION
+Sitio web personal desarrollado como proyecto final de programación web básica. Presenta mi formación académica, habilidades y proyectos realizados durante mi aprendizaje en software.
+
+ARCHIVOS PRINCIPALES
+index.html: página principal del portafolio.
+consulta.html: página que recibe y procesa los datos del formulario.
+estilos.css: hoja de estilos del sitio web.
+LEEME.txt: documentación y registro de pruebas.
+
+RECURSOS
+img/citas-medicas.webp: evidencia del sistema de gestión de pacientes y citas médicas.
+img/equipos-futbol.png: evidencia del sistema de gestión de equipos de fútbol.
+img/equipos-base-datos.png: evidencia de los registros de equipos en MySQL.
+media/presentacion.mp4: archivo de presentación personal.
+
+FORMULARIO Y METODO GET
+El formulario utiliza el método GET para enviar los datos seleccionados a consulta.html.
+
+Ejemplo de consulta:
+?proyecto=pacientes&tema=base-datos
+
+El parámetro proyecto=pacientes corresponde al sistema de gestión de pacientes y citas médicas.
+
+El parámetro tema=base-datos corresponde al tema de bases de datos.
+
+FUNCIONAMIENTO DEL METODO POST
+El método POST permite enviar información en el cuerpo de la solicitud HTTP, en lugar de mostrar los valores como parámetros de la URL.
+
+Para almacenar esa información sería necesario un servidor que recibiera los datos, los validara y ejecutara las operaciones necesarias para guardarlos en una base de datos.
+
+PRUEBAS DEL PROYECTO
+Estado de las pruebas: pendientes de ejecución.
+
+Se deben comprobar los siguientes aspectos:
+- Navegación entre las cinco secciones del portafolio.
+- Apertura de las evidencias de los proyectos.
+- Reproducción del audio.
+- Funcionamiento del formulario vacío.
+- Envío de una consulta válida.
+- Visualización de los parámetros GET en la dirección.
+- Visualización correcta en una pantalla de 375 píxeles.
+- Navegación mediante teclado y visibilidad del foco.
+
+FUENTES
+Desarrollo propio basado en los conocimientos adquiridos durante mi formación técnica laboral en software.
