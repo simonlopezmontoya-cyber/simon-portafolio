@@ -31,7 +31,11 @@ El método POST permite enviar información en el cuerpo de la solicitud HTTP, e
 Para almacenar esa información sería necesario un servidor que recibiera los datos, los validara y ejecutara las operaciones necesarias para guardarlos en una base de datos.
 
 PRUEBAS DEL PROYECTO
-Estado de las pruebas: pendientes de ejecución.
+Estado de las pruebas: realizadas.
+
+Se verificó la publicación del portafolio en GitHub Pages y se comprobó que la página carga correctamente.
+
+También se revisaron los elementos principales del sitio y su funcionamiento.
 
 Se deben comprobar los siguientes aspectos:
 - Navegación entre las cinco secciones del portafolio.
