@@ -1,51 +1,89 @@
 PORTAFOLIO PERSONAL - SIMON
 
-DESCRIPCION
+DESCRIPCIÓN
 Sitio web personal desarrollado como proyecto final de programación web básica. Presenta mi formación académica, habilidades y proyectos realizados durante mi aprendizaje en software.
 
 ARCHIVOS PRINCIPALES
-index.html: página principal del portafolio.
-consulta.html: página que recibe y procesa los datos del formulario.
-estilos.css: hoja de estilos del sitio web.
-LEEME.txt: documentación y registro de pruebas.
+index.html: Página principal del portafolio.
+consulta.html: Página que recibe y procesa los datos del formulario.
+estilos.css: Hoja de estilos del sitio web.
+LEEME.txt: Documentación y registro de pruebas.
+README.md: Documentación general del proyecto.
 
 RECURSOS
-img/citas-medicas.webp: evidencia del sistema de gestión de pacientes y citas médicas.
-img/equipos-futbol.png: evidencia del sistema de gestión de equipos de fútbol.
-img/equipos-base-datos.png: evidencia de los registros de equipos en MySQL.
-media/presentacion.mp4: archivo de presentación personal.
+img/citas-medicas.webp: Evidencia del sistema de gestión de pacientes y citas médicas.
+img/equipos-futbol.png: Evidencia del sistema de gestión de equipos de fútbol.
+img/equipos-base-datos.png: Evidencia de los registros de equipos en MySQL.
+media/presentacion.mp4: Archivo de presentación personal.
 
-FORMULARIO Y METODO GET
+FORMULARIO Y MÉTODO GET
 El formulario utiliza el método GET para enviar los datos seleccionados a consulta.html.
 
-Ejemplo de consulta:
-?proyecto=pacientes&tema=base-datos
+Ejemplo de consulta realizada:
+?proyecto=pacientes&tema=interfaz
 
-El parámetro proyecto=pacientes corresponde al sistema de gestión de pacientes y citas médicas.
+Interpretación:
+proyecto=pacientes: Sistema de gestión de pacientes y citas médicas.
+tema=interfaz: Tema de diseño de interfaz.
 
-El parámetro tema=base-datos corresponde al tema de bases de datos.
+La página consulta.html recibe los parámetros mediante URLSearchParams y muestra la información seleccionada.
 
-FUNCIONAMIENTO DEL METODO POST
+FUNCIONAMIENTO DEL MÉTODO POST
 El método POST permite enviar información en el cuerpo de la solicitud HTTP, en lugar de mostrar los valores como parámetros de la URL.
 
 Para almacenar esa información sería necesario un servidor que recibiera los datos, los validara y ejecutara las operaciones necesarias para guardarlos en una base de datos.
 
 PRUEBAS DEL PROYECTO
-Estado de las pruebas: realizadas.
 
-Se verificó la publicación del portafolio en GitHub Pages y se comprobó que la página carga correctamente.
+1. NAVEGACIÓN
+Se comprobó el funcionamiento de los enlaces del menú y el acceso a las cinco secciones del portafolio.
+Resultado: Funcionamiento correcto.
 
-También se revisaron los elementos principales del sitio y su funcionamiento.
+2. EVIDENCIAS
+Se comprobó la apertura de los recursos visuales correspondientes a los proyectos académicos.
+Resultado: Funcionamiento correcto.
 
-Se deben comprobar los siguientes aspectos:
-- Navegación entre las cinco secciones del portafolio.
-- Apertura de las evidencias de los proyectos.
-- Reproducción del audio.
-- Funcionamiento del formulario vacío.
-- Envío de una consulta válida.
-- Visualización de los parámetros GET en la dirección.
-- Visualización correcta en una pantalla de 375 píxeles.
-- Navegación mediante teclado y visibilidad del foco.
+3. RECURSO MULTIMEDIA
+Se comprobó la reproducción del archivo de presentación personal.
+Resultado: Funcionamiento correcto.
+
+4. FORMULARIO VACÍO
+Se comprobó que el formulario impida el envío cuando los campos obligatorios están vacíos.
+Resultado: Funcionamiento correcto.
+
+5. ENVÍO DE CONSULTA
+Se realizó un envío de prueba con los siguientes valores:
+?proyecto=pacientes&tema=interfaz
+Resultado: Los parámetros aparecen correctamente en la dirección.
+
+6. PÁGINA DE CONSULTA
+Se comprobó que consulta.html recibe los parámetros y presenta la información seleccionada.
+Resultado: Funcionamiento correcto.
+
+7. ADAPTACIÓN MÓVIL
+Se comprobó la visualización del portafolio en una pantalla de 375 píxeles de ancho. El contenido se mantiene organizado y legible.
+Resultado: Funcionamiento correcto.
+
+8. NAVEGACIÓN POR TECLADO
+Se recorrieron los elementos interactivos mediante la tecla Tab y se comprobó la visibilidad del indicador de enfoque.
+Resultado: Funcionamiento correcto.
+
+9. ORGANIZACIÓN DE ARCHIVOS
+Se descargó una copia del repositorio y se comprobó la apertura de index.html, así como el funcionamiento de los recursos y las rutas relativas.
+Resultado: Funcionamiento correcto.
+
+OBSERVACIONES
+El proyecto utiliza tecnologías web básicas y está publicado mediante GitHub Pages.
+
+El formulario funciona como demostración del envío de información mediante GET. No almacena datos en una base de datos.
 
 FUENTES
 Desarrollo propio basado en los conocimientos adquiridos durante mi formación técnica laboral en software.
+
+Documentación de referencia:
+MDN Web Docs: HTML, CSS y JavaScript.
+GitHub Pages: Documentación oficial de publicación de sitios web.
+
+AUTOR
+Simon
+Estudiante de secundaria y formación técnica laboral en software.
